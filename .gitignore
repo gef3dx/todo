@@ -1,0 +1,19 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+go.sum
+go.mod
+
+# env
+.env
+out
+
+# OS
+.DS_Store
+Thumbs.db
